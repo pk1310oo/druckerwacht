@@ -1,5 +1,5 @@
 {
-  "voice": "nPczCjzI2devNBz1zQrb",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
   "scenes": [
     {
       "id": "s1-hook",
@@ -29,5 +29,6 @@
       "id": "s7-end",
       "text": "Free for Windows, Mac and Linux. Link in bio."
     }
-  ]
+  ],
+  "model": "eleven_v3"
 }

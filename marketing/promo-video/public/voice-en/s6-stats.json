@@ -2,85 +2,85 @@
  {
   "text": "Plus",
   "startMs": 0,
-  "endMs": 313,
-  "timestampMs": 157,
+  "endMs": 240,
+  "timestampMs": 120,
   "confidence": 1
  },
  {
   "text": " stats,",
-  "startMs": 360,
-  "endMs": 859,
-  "timestampMs": 610,
+  "startMs": 320,
+  "endMs": 880,
+  "timestampMs": 600,
   "confidence": 1
  },
  {
   "text": " power",
-  "startMs": 906,
-  "endMs": 1173,
-  "timestampMs": 1040,
+  "startMs": 933,
+  "endMs": 1200,
+  "timestampMs": 1067,
   "confidence": 1
  },
  {
   "text": " costs,",
-  "startMs": 1242,
-  "endMs": 1718,
-  "timestampMs": 1480,
+  "startMs": 1293,
+  "endMs": 1840,
+  "timestampMs": 1567,
   "confidence": 1
  },
  {
   "text": " and",
-  "startMs": 1800,
-  "endMs": 1950,
-  "timestampMs": 1875,
+  "startMs": 1860,
+  "endMs": 1920,
+  "timestampMs": 1890,
   "confidence": 1
  },
  {
   "text": " an",
-  "startMs": 2009,
-  "endMs": 2078,
-  "timestampMs": 2044,
+  "startMs": 1947,
+  "endMs": 2000,
+  "timestampMs": 1974,
   "confidence": 1
  },
  {
   "text": " AI",
-  "startMs": 2148,
-  "endMs": 2450,
-  "timestampMs": 2299,
+  "startMs": 2107,
+  "endMs": 2320,
+  "timestampMs": 2214,
   "confidence": 1
  },
  {
   "text": " watchdog",
-  "startMs": 2519,
-  "endMs": 3088,
-  "timestampMs": 2804,
+  "startMs": 2400,
+  "endMs": 3040,
+  "timestampMs": 2720,
   "confidence": 1
  },
  {
   "text": " that",
-  "startMs": 3135,
-  "endMs": 3239,
-  "timestampMs": 3187,
+  "startMs": 3056,
+  "endMs": 3120,
+  "timestampMs": 3088,
   "confidence": 1
  },
  {
   "text": " catches",
-  "startMs": 3286,
-  "endMs": 3646,
-  "timestampMs": 3466,
+  "startMs": 3180,
+  "endMs": 3600,
+  "timestampMs": 3390,
   "confidence": 1
  },
  {
   "text": " failed",
-  "startMs": 3704,
-  "endMs": 3947,
-  "timestampMs": 3826,
+  "startMs": 3646,
+  "endMs": 3920,
+  "timestampMs": 3783,
   "confidence": 1
  },
  {
   "text": " prints.",
-  "startMs": 3994,
-  "endMs": 4690,
-  "timestampMs": 4342,
+  "startMs": 3989,
+  "endMs": 5040,
+  "timestampMs": 4515,
   "confidence": 1
  }
 ]

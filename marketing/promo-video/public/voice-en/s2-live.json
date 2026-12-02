@@ -1,86 +1,93 @@
 [
  {
-  "text": "Druckerwacht",
+  "text": "This",
   "startMs": 0,
-  "endMs": 685,
-  "timestampMs": 343,
+  "endMs": 160,
+  "timestampMs": 80,
+  "confidence": 1
+ },
+ {
+  "text": " app",
+  "startMs": 220,
+  "endMs": 400,
+  "timestampMs": 310,
   "confidence": 1
  },
  {
   "text": " shows",
-  "startMs": 708,
-  "endMs": 964,
-  "timestampMs": 836,
+  "startMs": 467,
+  "endMs": 800,
+  "timestampMs": 634,
   "confidence": 1
  },
  {
   "text": " every",
-  "startMs": 1057,
-  "endMs": 1324,
-  "timestampMs": 1191,
+  "startMs": 867,
+  "endMs": 1200,
+  "timestampMs": 1034,
   "confidence": 1
  },
  {
   "text": " print",
-  "startMs": 1393,
-  "endMs": 1602,
-  "timestampMs": 1498,
+  "startMs": 1267,
+  "endMs": 1600,
+  "timestampMs": 1434,
   "confidence": 1
  },
  {
   "text": " live:",
-  "startMs": 1649,
-  "endMs": 2078,
-  "timestampMs": 1864,
+  "startMs": 1712,
+  "endMs": 2480,
+  "timestampMs": 2096,
   "confidence": 1
  },
  {
   "text": " temperatures,",
-  "startMs": 2357,
-  "endMs": 2949,
-  "timestampMs": 2653,
+  "startMs": 2529,
+  "endMs": 3280,
+  "timestampMs": 2905,
   "confidence": 1
  },
  {
   "text": " progress,",
-  "startMs": 2995,
-  "endMs": 3646,
-  "timestampMs": 3321,
+  "startMs": 3342,
+  "endMs": 3920,
+  "timestampMs": 3631,
   "confidence": 1
  },
  {
   "text": " and",
-  "startMs": 3704,
-  "endMs": 3855,
-  "timestampMs": 3780,
+  "startMs": 3960,
+  "endMs": 4080,
+  "timestampMs": 4020,
   "confidence": 1
  },
  {
   "text": " exactly",
-  "startMs": 3913,
-  "endMs": 4423,
-  "timestampMs": 4168,
+  "startMs": 4150,
+  "endMs": 4640,
+  "timestampMs": 4395,
   "confidence": 1
  },
  {
   "text": " when",
-  "startMs": 4470,
-  "endMs": 4586,
-  "timestampMs": 4528,
+  "startMs": 4672,
+  "endMs": 4800,
+  "timestampMs": 4736,
   "confidence": 1
  },
  {
   "text": " it's",
-  "startMs": 4621,
-  "endMs": 4725,
-  "timestampMs": 4673,
+  "startMs": 4827,
+  "endMs": 4960,
+  "timestampMs": 4894,
   "confidence": 1
  },
  {
   "text": " done.",
-  "startMs": 4772,
-  "endMs": 5341,
-  "timestampMs": 5057,
+  "startMs": 5008,
+  "endMs": 5920,
+  "timestampMs": 5464,
   "confidence": 1
  }
 ]

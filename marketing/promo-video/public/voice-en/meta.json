@@ -1,30 +1,30 @@
 [
  {
   "id": "s1-hook",
-  "seconds": 2.694
+  "seconds": 2.72
  },
  {
   "id": "s2-live",
-  "seconds": 5.341
+  "seconds": 5.92
  },
  {
   "id": "s3-fleet",
-  "seconds": 4.923
+  "seconds": 4.88
  },
  {
   "id": "s4-sleep",
-  "seconds": 4.365
+  "seconds": 5.04
  },
  {
   "id": "s5-ai",
-  "seconds": 7.338
+  "seconds": 6.24
  },
  {
   "id": "s6-stats",
-  "seconds": 4.69
+  "seconds": 5.04
  },
  {
   "id": "s7-end",
-  "seconds": 3.762
+  "seconds": 3.6
  }
 ]

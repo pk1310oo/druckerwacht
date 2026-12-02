@@ -1,72 +1,65 @@
 [
  {
-  "text": "Druckerwacht.",
+  "text": "Free",
   "startMs": 0,
-  "endMs": 789,
-  "timestampMs": 395,
-  "confidence": 1
- },
- {
-  "text": " Free",
-  "startMs": 998,
-  "endMs": 1207,
-  "timestampMs": 1103,
+  "endMs": 160,
+  "timestampMs": 80,
   "confidence": 1
  },
  {
   "text": " for",
-  "startMs": 1242,
-  "endMs": 1347,
-  "timestampMs": 1295,
+  "startMs": 220,
+  "endMs": 400,
+  "timestampMs": 310,
   "confidence": 1
  },
  {
   "text": " Windows,",
-  "startMs": 1393,
-  "endMs": 1800,
-  "timestampMs": 1597,
+  "startMs": 460,
+  "endMs": 960,
+  "timestampMs": 710,
   "confidence": 1
  },
  {
   "text": " Mac",
-  "startMs": 1858,
-  "endMs": 2101,
-  "timestampMs": 1980,
+  "startMs": 1060,
+  "endMs": 1360,
+  "timestampMs": 1210,
   "confidence": 1
  },
  {
   "text": " and",
-  "startMs": 2159,
-  "endMs": 2241,
-  "timestampMs": 2200,
+  "startMs": 1420,
+  "endMs": 1600,
+  "timestampMs": 1510,
   "confidence": 1
  },
  {
   "text": " Linux.",
-  "startMs": 2310,
-  "endMs": 2728,
-  "timestampMs": 2519,
+  "startMs": 1680,
+  "endMs": 2160,
+  "timestampMs": 1920,
   "confidence": 1
  },
  {
   "text": " Link",
-  "startMs": 2775,
-  "endMs": 2972,
-  "timestampMs": 2874,
+  "startMs": 2240,
+  "endMs": 2560,
+  "timestampMs": 2400,
   "confidence": 1
  },
  {
   "text": " in",
-  "startMs": 3019,
-  "endMs": 3065,
-  "timestampMs": 3042,
+  "startMs": 2667,
+  "endMs": 2880,
+  "timestampMs": 2774,
   "confidence": 1
  },
  {
   "text": " bio.",
-  "startMs": 3123,
-  "endMs": 3762,
-  "timestampMs": 3443,
+  "startMs": 3020,
+  "endMs": 3600,
+  "timestampMs": 3310,
   "confidence": 1
  }
 ]

@@ -2,85 +2,85 @@
  {
   "text": "At",
   "startMs": 0,
-  "endMs": 163,
-  "timestampMs": 82,
+  "endMs": 80,
+  "timestampMs": 40,
   "confidence": 1
  },
  {
   "text": " night,",
-  "startMs": 232,
-  "endMs": 488,
-  "timestampMs": 360,
+  "startMs": 147,
+  "endMs": 560,
+  "timestampMs": 354,
   "confidence": 1
  },
  {
   "text": " switch",
-  "startMs": 522,
-  "endMs": 813,
-  "timestampMs": 668,
+  "startMs": 594,
+  "endMs": 800,
+  "timestampMs": 697,
   "confidence": 1
  },
  {
   "text": " to",
-  "startMs": 871,
-  "endMs": 940,
-  "timestampMs": 906,
+  "startMs": 853,
+  "endMs": 960,
+  "timestampMs": 907,
   "confidence": 1
  },
  {
   "text": " Deep",
-  "startMs": 998,
-  "endMs": 1173,
-  "timestampMs": 1086,
+  "startMs": 1024,
+  "endMs": 1280,
+  "timestampMs": 1152,
   "confidence": 1
  },
  {
   "text": " Sleep:",
-  "startMs": 1231,
-  "endMs": 1625,
-  "timestampMs": 1428,
+  "startMs": 1360,
+  "endMs": 2080,
+  "timestampMs": 1720,
   "confidence": 1
  },
  {
   "text": " slow,",
-  "startMs": 1869,
-  "endMs": 2426,
-  "timestampMs": 2148,
+  "startMs": 2176,
+  "endMs": 2800,
+  "timestampMs": 2488,
   "confidence": 1
  },
  {
   "text": " quiet,",
-  "startMs": 2508,
-  "endMs": 2984,
-  "timestampMs": 2746,
+  "startMs": 2867,
+  "endMs": 3360,
+  "timestampMs": 3114,
   "confidence": 1
  },
  {
   "text": " and",
-  "startMs": 3019,
-  "endMs": 3204,
-  "timestampMs": 3112,
+  "startMs": 3400,
+  "endMs": 3520,
+  "timestampMs": 3460,
   "confidence": 1
  },
  {
   "text": " every",
-  "startMs": 3286,
-  "endMs": 3506,
-  "timestampMs": 3396,
+  "startMs": 3600,
+  "endMs": 4000,
+  "timestampMs": 3800,
   "confidence": 1
  },
  {
   "text": " fan",
-  "startMs": 3553,
-  "endMs": 3750,
-  "timestampMs": 3652,
+  "startMs": 4120,
+  "endMs": 4480,
+  "timestampMs": 4300,
   "confidence": 1
  },
  {
   "text": " off.",
-  "startMs": 3831,
-  "endMs": 4365,
-  "timestampMs": 4098,
+  "startMs": 4600,
+  "endMs": 5040,
+  "timestampMs": 4820,
   "confidence": 1
  }
 ]

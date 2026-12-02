@@ -2,162 +2,162 @@
  {
   "text": "And",
   "startMs": 0,
-  "endMs": 163,
-  "timestampMs": 82,
+  "endMs": 80,
+  "timestampMs": 40,
   "confidence": 1
  },
  {
   "text": " the",
-  "startMs": 209,
-  "endMs": 279,
-  "timestampMs": 244,
+  "startMs": 100,
+  "endMs": 160,
+  "timestampMs": 130,
   "confidence": 1
  },
  {
   "text": " best",
-  "startMs": 325,
-  "endMs": 546,
-  "timestampMs": 436,
+  "startMs": 192,
+  "endMs": 320,
+  "timestampMs": 256,
   "confidence": 1
  },
  {
   "text": " part:",
-  "startMs": 604,
-  "endMs": 975,
-  "timestampMs": 790,
+  "startMs": 384,
+  "endMs": 1120,
+  "timestampMs": 752,
   "confidence": 1
  },
  {
   "text": " just",
-  "startMs": 1486,
-  "endMs": 1718,
-  "timestampMs": 1602,
+  "startMs": 1152,
+  "endMs": 1280,
+  "timestampMs": 1216,
   "confidence": 1
  },
  {
   "text": " say",
-  "startMs": 1765,
-  "endMs": 1927,
-  "timestampMs": 1846,
+  "startMs": 1320,
+  "endMs": 1440,
+  "timestampMs": 1380,
   "confidence": 1
  },
  {
   "text": " what",
-  "startMs": 1974,
-  "endMs": 2090,
-  "timestampMs": 2032,
+  "startMs": 1456,
+  "endMs": 1520,
+  "timestampMs": 1488,
   "confidence": 1
  },
  {
   "text": " you",
-  "startMs": 2136,
-  "endMs": 2206,
-  "timestampMs": 2171,
+  "startMs": 1560,
+  "endMs": 1680,
+  "timestampMs": 1620,
   "confidence": 1
  },
  {
   "text": " need.",
-  "startMs": 2264,
-  "endMs": 2624,
-  "timestampMs": 2444,
+  "startMs": 1744,
+  "endMs": 2160,
+  "timestampMs": 1952,
   "confidence": 1
  },
  {
   "text": " \"Add",
-  "startMs": 3135,
-  "endMs": 3495,
-  "timestampMs": 3315,
+  "startMs": 2360,
+  "endMs": 2640,
+  "timestampMs": 2500,
   "confidence": 1
  },
  {
   "text": " a",
-  "startMs": 3541,
-  "endMs": 3564,
-  "timestampMs": 3553,
+  "startMs": 2680,
+  "endMs": 2720,
+  "timestampMs": 2700,
   "confidence": 1
  },
  {
   "text": " hook",
-  "startMs": 3646,
-  "endMs": 3843,
-  "timestampMs": 3745,
+  "startMs": 2768,
+  "endMs": 2960,
+  "timestampMs": 2864,
   "confidence": 1
  },
  {
   "text": " on",
-  "startMs": 3889,
-  "endMs": 3959,
-  "timestampMs": 3924,
+  "startMs": 2987,
+  "endMs": 3040,
+  "timestampMs": 3014,
   "confidence": 1
  },
  {
   "text": " the",
-  "startMs": 3982,
-  "endMs": 4052,
-  "timestampMs": 4017,
+  "startMs": 3080,
+  "endMs": 3200,
+  "timestampMs": 3140,
   "confidence": 1
  },
  {
   "text": " front.\"",
-  "startMs": 4110,
-  "endMs": 4563,
-  "timestampMs": 4337,
+  "startMs": 3253,
+  "endMs": 3600,
+  "timestampMs": 3427,
   "confidence": 1
  },
  {
   "text": " The",
-  "startMs": 4888,
-  "endMs": 5027,
-  "timestampMs": 4958,
+  "startMs": 3700,
+  "endMs": 4000,
+  "timestampMs": 3850,
   "confidence": 1
  },
  {
   "text": " AI",
-  "startMs": 5097,
-  "endMs": 5433,
-  "timestampMs": 5265,
+  "startMs": 4160,
+  "endMs": 4480,
+  "timestampMs": 4320,
   "confidence": 1
  },
  {
   "text": " builds",
-  "startMs": 5515,
-  "endMs": 5770,
-  "timestampMs": 5643,
+  "startMs": 4537,
+  "endMs": 4880,
+  "timestampMs": 4709,
   "confidence": 1
  },
  {
   "text": " it",
-  "startMs": 5805,
-  "endMs": 5875,
-  "timestampMs": 5840,
+  "startMs": 4907,
+  "endMs": 4960,
+  "timestampMs": 4934,
   "confidence": 1
  },
  {
   "text": " right",
-  "startMs": 5991,
-  "endMs": 6258,
-  "timestampMs": 6125,
+  "startMs": 5013,
+  "endMs": 5280,
+  "timestampMs": 5147,
   "confidence": 1
  },
  {
   "text": " onto",
-  "startMs": 6304,
-  "endMs": 6467,
-  "timestampMs": 6386,
+  "startMs": 5344,
+  "endMs": 5600,
+  "timestampMs": 5472,
   "confidence": 1
  },
  {
   "text": " your",
-  "startMs": 6513,
-  "endMs": 6618,
-  "timestampMs": 6566,
+  "startMs": 5632,
+  "endMs": 5760,
+  "timestampMs": 5696,
   "confidence": 1
  },
  {
   "text": " model.",
-  "startMs": 6676,
-  "endMs": 7338,
-  "timestampMs": 7007,
+  "startMs": 5827,
+  "endMs": 6240,
+  "timestampMs": 6034,
   "confidence": 1
  }
 ]

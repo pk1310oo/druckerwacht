@@ -10,7 +10,11 @@ for (const s of cfg.scenes) {
   const r = await fetch(`https://api.elevenlabs.io/v1/text-to-speech/${voice}/with-timestamps?output_format=mp3_44100_128`, {
     method: "POST",
     headers: { "xi-api-key": process.env.ELEVENLABS_API_KEY ?? "", "Content-Type": "application/json" },
-    body: JSON.stringify({ text: s.text, model_id: "eleven_multilingual_v2", voice_settings: { stability: 0.42, similarity_boost: 0.8, style: 0.35, use_speaker_boost: true } }),
+    body: JSON.stringify(
+      (cfg.model ?? "eleven_multilingual_v2") === "eleven_v3"
+        ? { text: s.text, model_id: "eleven_v3", voice_settings: { stability: 0.5 } }
+        : { text: s.text, model_id: cfg.model ?? "eleven_multilingual_v2", voice_settings: { stability: 0.42, similarity_boost: 0.8, style: 0.35, use_speaker_boost: true } },
+    ),
   });
   if (!r.ok) throw new Error(`${s.id}: ${r.status} ${await r.text()}`);
   const d = await r.json();
