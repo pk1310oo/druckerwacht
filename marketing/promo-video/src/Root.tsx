@@ -1,4 +1,5 @@
 import { Composition, Folder } from "remotion";
+import { HypeAi, HypeEnd, HypeFleet, HypeHook, HypeLive, HypeSleep, HypeStats, hypeFrames, hypeTotal, PromoHype } from "./PromoHype";
 import { AiEN, EndEN, enFrames, enTotal, FleetEN, HookEN, LiveEN, PromoEN, SleepEN, StatsEN } from "./PromoEN";
 import { AiScene, EndScene, FleetScene, FPS, HookScene, LiveScene, Promo, sceneFrames, SleepScene, StatsScene, totalFrames } from "./Promo";
 
@@ -10,6 +11,16 @@ export const RemotionRoot: React.FC = () => {
     <>
       <Composition id="Promo" component={Promo} durationInFrames={totalFrames()} fps={FPS} width={W} height={H} />
       <Composition id="PromoEN" component={PromoEN} durationInFrames={enTotal()} fps={FPS} width={W} height={H} />
+      <Composition id="PromoHype" component={PromoHype} durationInFrames={hypeTotal()} fps={FPS} width={W} height={H} />
+      <Folder name="Scenes-Hype">
+        <Composition id="HypeHook" component={HypeHook} durationInFrames={hypeFrames("s1-hook")} fps={FPS} width={W} height={H} />
+        <Composition id="HypeLive" component={HypeLive} durationInFrames={hypeFrames("s2-live")} fps={FPS} width={W} height={H} />
+        <Composition id="HypeFleet" component={HypeFleet} durationInFrames={hypeFrames("s3-fleet")} fps={FPS} width={W} height={H} />
+        <Composition id="HypeSleep" component={HypeSleep} durationInFrames={hypeFrames("s4-sleep")} fps={FPS} width={W} height={H} />
+        <Composition id="HypeAi" component={HypeAi} durationInFrames={hypeFrames("s5-ai")} fps={FPS} width={W} height={H} />
+        <Composition id="HypeStats" component={HypeStats} durationInFrames={hypeFrames("s6-stats")} fps={FPS} width={W} height={H} />
+        <Composition id="HypeEnd" component={HypeEnd} durationInFrames={hypeFrames("s7-end")} fps={FPS} width={W} height={H} />
+      </Folder>
       <Folder name="Scenes-EN">
         <Composition id="HookEN" component={HookEN} durationInFrames={enFrames("s1-hook")} fps={FPS} width={W} height={H} />
         <Composition id="LiveEN" component={LiveEN} durationInFrames={enFrames("s2-live")} fps={FPS} width={W} height={H} />
