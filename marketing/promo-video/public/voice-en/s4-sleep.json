@@ -1,0 +1,86 @@
+[
+ {
+  "text": "At",
+  "startMs": 0,
+  "endMs": 163,
+  "timestampMs": 82,
+  "confidence": 1
+ },
+ {
+  "text": " night,",
+  "startMs": 232,
+  "endMs": 488,
+  "timestampMs": 360,
+  "confidence": 1
+ },
+ {
+  "text": " switch",
+  "startMs": 522,
+  "endMs": 813,
+  "timestampMs": 668,
+  "confidence": 1
+ },
+ {
+  "text": " to",
+  "startMs": 871,
+  "endMs": 940,
+  "timestampMs": 906,
+  "confidence": 1
+ },
+ {
+  "text": " Deep",
+  "startMs": 998,
+  "endMs": 1173,
+  "timestampMs": 1086,
+  "confidence": 1
+ },
+ {
+  "text": " Sleep:",
+  "startMs": 1231,
+  "endMs": 1625,
+  "timestampMs": 1428,
+  "confidence": 1
+ },
+ {
+  "text": " slow,",
+  "startMs": 1869,
+  "endMs": 2426,
+  "timestampMs": 2148,
+  "confidence": 1
+ },
+ {
+  "text": " quiet,",
+  "startMs": 2508,
+  "endMs": 2984,
+  "timestampMs": 2746,
+  "confidence": 1
+ },
+ {
+  "text": " and",
+  "startMs": 3019,
+  "endMs": 3204,
+  "timestampMs": 3112,
+  "confidence": 1
+ },
+ {
+  "text": " every",
+  "startMs": 3286,
+  "endMs": 3506,
+  "timestampMs": 3396,
+  "confidence": 1
+ },
+ {
+  "text": " fan",
+  "startMs": 3553,
+  "endMs": 3750,
+  "timestampMs": 3652,
+  "confidence": 1
+ },
+ {
+  "text": " off.",
+  "startMs": 3831,
+  "endMs": 4365,
+  "timestampMs": 4098,
+  "confidence": 1
+ }
+]

@@ -1,0 +1,86 @@
+[
+ {
+  "text": "Druckerwacht",
+  "startMs": 0,
+  "endMs": 685,
+  "timestampMs": 343,
+  "confidence": 1
+ },
+ {
+  "text": " shows",
+  "startMs": 708,
+  "endMs": 964,
+  "timestampMs": 836,
+  "confidence": 1
+ },
+ {
+  "text": " every",
+  "startMs": 1057,
+  "endMs": 1324,
+  "timestampMs": 1191,
+  "confidence": 1
+ },
+ {
+  "text": " print",
+  "startMs": 1393,
+  "endMs": 1602,
+  "timestampMs": 1498,
+  "confidence": 1
+ },
+ {
+  "text": " live:",
+  "startMs": 1649,
+  "endMs": 2078,
+  "timestampMs": 1864,
+  "confidence": 1
+ },
+ {
+  "text": " temperatures,",
+  "startMs": 2357,
+  "endMs": 2949,
+  "timestampMs": 2653,
+  "confidence": 1
+ },
+ {
+  "text": " progress,",
+  "startMs": 2995,
+  "endMs": 3646,
+  "timestampMs": 3321,
+  "confidence": 1
+ },
+ {
+  "text": " and",
+  "startMs": 3704,
+  "endMs": 3855,
+  "timestampMs": 3780,
+  "confidence": 1
+ },
+ {
+  "text": " exactly",
+  "startMs": 3913,
+  "endMs": 4423,
+  "timestampMs": 4168,
+  "confidence": 1
+ },
+ {
+  "text": " when",
+  "startMs": 4470,
+  "endMs": 4586,
+  "timestampMs": 4528,
+  "confidence": 1
+ },
+ {
+  "text": " it's",
+  "startMs": 4621,
+  "endMs": 4725,
+  "timestampMs": 4673,
+  "confidence": 1
+ },
+ {
+  "text": " done.",
+  "startMs": 4772,
+  "endMs": 5341,
+  "timestampMs": 5057,
+  "confidence": 1
+ }
+]

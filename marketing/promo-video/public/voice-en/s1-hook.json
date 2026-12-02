@@ -1,0 +1,72 @@
+[
+ {
+  "text": "Your",
+  "startMs": 0,
+  "endMs": 221,
+  "timestampMs": 111,
+  "confidence": 1
+ },
+ {
+  "text": " 3D",
+  "startMs": 313,
+  "endMs": 546,
+  "timestampMs": 430,
+  "confidence": 1
+ },
+ {
+  "text": " printer",
+  "startMs": 673,
+  "endMs": 929,
+  "timestampMs": 801,
+  "confidence": 1
+ },
+ {
+  "text": " can",
+  "startMs": 975,
+  "endMs": 1091,
+  "timestampMs": 1033,
+  "confidence": 1
+ },
+ {
+  "text": " do",
+  "startMs": 1138,
+  "endMs": 1254,
+  "timestampMs": 1196,
+  "confidence": 1
+ },
+ {
+  "text": " way",
+  "startMs": 1335,
+  "endMs": 1556,
+  "timestampMs": 1446,
+  "confidence": 1
+ },
+ {
+  "text": " more",
+  "startMs": 1637,
+  "endMs": 1776,
+  "timestampMs": 1707,
+  "confidence": 1
+ },
+ {
+  "text": " than",
+  "startMs": 1800,
+  "endMs": 1904,
+  "timestampMs": 1852,
+  "confidence": 1
+ },
+ {
+  "text": " you",
+  "startMs": 1950,
+  "endMs": 2020,
+  "timestampMs": 1985,
+  "confidence": 1
+ },
+ {
+  "text": " think.",
+  "startMs": 2078,
+  "endMs": 2694,
+  "timestampMs": 2386,
+  "confidence": 1
+ }
+]

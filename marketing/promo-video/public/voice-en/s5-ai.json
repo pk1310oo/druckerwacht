@@ -1,0 +1,163 @@
+[
+ {
+  "text": "And",
+  "startMs": 0,
+  "endMs": 163,
+  "timestampMs": 82,
+  "confidence": 1
+ },
+ {
+  "text": " the",
+  "startMs": 209,
+  "endMs": 279,
+  "timestampMs": 244,
+  "confidence": 1
+ },
+ {
+  "text": " best",
+  "startMs": 325,
+  "endMs": 546,
+  "timestampMs": 436,
+  "confidence": 1
+ },
+ {
+  "text": " part:",
+  "startMs": 604,
+  "endMs": 975,
+  "timestampMs": 790,
+  "confidence": 1
+ },
+ {
+  "text": " just",
+  "startMs": 1486,
+  "endMs": 1718,
+  "timestampMs": 1602,
+  "confidence": 1
+ },
+ {
+  "text": " say",
+  "startMs": 1765,
+  "endMs": 1927,
+  "timestampMs": 1846,
+  "confidence": 1
+ },
+ {
+  "text": " what",
+  "startMs": 1974,
+  "endMs": 2090,
+  "timestampMs": 2032,
+  "confidence": 1
+ },
+ {
+  "text": " you",
+  "startMs": 2136,
+  "endMs": 2206,
+  "timestampMs": 2171,
+  "confidence": 1
+ },
+ {
+  "text": " need.",
+  "startMs": 2264,
+  "endMs": 2624,
+  "timestampMs": 2444,
+  "confidence": 1
+ },
+ {
+  "text": " \"Add",
+  "startMs": 3135,
+  "endMs": 3495,
+  "timestampMs": 3315,
+  "confidence": 1
+ },
+ {
+  "text": " a",
+  "startMs": 3541,
+  "endMs": 3564,
+  "timestampMs": 3553,
+  "confidence": 1
+ },
+ {
+  "text": " hook",
+  "startMs": 3646,
+  "endMs": 3843,
+  "timestampMs": 3745,
+  "confidence": 1
+ },
+ {
+  "text": " on",
+  "startMs": 3889,
+  "endMs": 3959,
+  "timestampMs": 3924,
+  "confidence": 1
+ },
+ {
+  "text": " the",
+  "startMs": 3982,
+  "endMs": 4052,
+  "timestampMs": 4017,
+  "confidence": 1
+ },
+ {
+  "text": " front.\"",
+  "startMs": 4110,
+  "endMs": 4563,
+  "timestampMs": 4337,
+  "confidence": 1
+ },
+ {
+  "text": " The",
+  "startMs": 4888,
+  "endMs": 5027,
+  "timestampMs": 4958,
+  "confidence": 1
+ },
+ {
+  "text": " AI",
+  "startMs": 5097,
+  "endMs": 5433,
+  "timestampMs": 5265,
+  "confidence": 1
+ },
+ {
+  "text": " builds",
+  "startMs": 5515,
+  "endMs": 5770,
+  "timestampMs": 5643,
+  "confidence": 1
+ },
+ {
+  "text": " it",
+  "startMs": 5805,
+  "endMs": 5875,
+  "timestampMs": 5840,
+  "confidence": 1
+ },
+ {
+  "text": " right",
+  "startMs": 5991,
+  "endMs": 6258,
+  "timestampMs": 6125,
+  "confidence": 1
+ },
+ {
+  "text": " onto",
+  "startMs": 6304,
+  "endMs": 6467,
+  "timestampMs": 6386,
+  "confidence": 1
+ },
+ {
+  "text": " your",
+  "startMs": 6513,
+  "endMs": 6618,
+  "timestampMs": 6566,
+  "confidence": 1
+ },
+ {
+  "text": " model.",
+  "startMs": 6676,
+  "endMs": 7338,
+  "timestampMs": 7007,
+  "confidence": 1
+ }
+]

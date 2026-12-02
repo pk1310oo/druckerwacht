@@ -1,4 +1,5 @@
 import { Composition, Folder } from "remotion";
+import { AiEN, EndEN, enFrames, enTotal, FleetEN, HookEN, LiveEN, PromoEN, SleepEN, StatsEN } from "./PromoEN";
 import { AiScene, EndScene, FleetScene, FPS, HookScene, LiveScene, Promo, sceneFrames, SleepScene, StatsScene, totalFrames } from "./Promo";
 
 const W = 1080;
@@ -8,6 +9,16 @@ export const RemotionRoot: React.FC = () => {
   return (
     <>
       <Composition id="Promo" component={Promo} durationInFrames={totalFrames()} fps={FPS} width={W} height={H} />
+      <Composition id="PromoEN" component={PromoEN} durationInFrames={enTotal()} fps={FPS} width={W} height={H} />
+      <Folder name="Scenes-EN">
+        <Composition id="HookEN" component={HookEN} durationInFrames={enFrames("s1-hook")} fps={FPS} width={W} height={H} />
+        <Composition id="LiveEN" component={LiveEN} durationInFrames={enFrames("s2-live")} fps={FPS} width={W} height={H} />
+        <Composition id="FleetEN" component={FleetEN} durationInFrames={enFrames("s3-fleet")} fps={FPS} width={W} height={H} />
+        <Composition id="SleepEN" component={SleepEN} durationInFrames={enFrames("s4-sleep")} fps={FPS} width={W} height={H} />
+        <Composition id="AiEN" component={AiEN} durationInFrames={enFrames("s5-ai")} fps={FPS} width={W} height={H} />
+        <Composition id="StatsEN" component={StatsEN} durationInFrames={enFrames("s6-stats")} fps={FPS} width={W} height={H} />
+        <Composition id="EndEN" component={EndEN} durationInFrames={enFrames("s7-end")} fps={FPS} width={W} height={H} />
+      </Folder>
       <Folder name="Szenen">
         <Composition id="Hook" component={HookScene} durationInFrames={sceneFrames("s1-hook")} fps={FPS} width={W} height={H} />
         <Composition id="Live" component={LiveScene} durationInFrames={sceneFrames("s2-live")} fps={FPS} width={W} height={H} />

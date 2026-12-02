@@ -1,0 +1,86 @@
+[
+ {
+  "text": "Plus",
+  "startMs": 0,
+  "endMs": 313,
+  "timestampMs": 157,
+  "confidence": 1
+ },
+ {
+  "text": " stats,",
+  "startMs": 360,
+  "endMs": 859,
+  "timestampMs": 610,
+  "confidence": 1
+ },
+ {
+  "text": " power",
+  "startMs": 906,
+  "endMs": 1173,
+  "timestampMs": 1040,
+  "confidence": 1
+ },
+ {
+  "text": " costs,",
+  "startMs": 1242,
+  "endMs": 1718,
+  "timestampMs": 1480,
+  "confidence": 1
+ },
+ {
+  "text": " and",
+  "startMs": 1800,
+  "endMs": 1950,
+  "timestampMs": 1875,
+  "confidence": 1
+ },
+ {
+  "text": " an",
+  "startMs": 2009,
+  "endMs": 2078,
+  "timestampMs": 2044,
+  "confidence": 1
+ },
+ {
+  "text": " AI",
+  "startMs": 2148,
+  "endMs": 2450,
+  "timestampMs": 2299,
+  "confidence": 1
+ },
+ {
+  "text": " watchdog",
+  "startMs": 2519,
+  "endMs": 3088,
+  "timestampMs": 2804,
+  "confidence": 1
+ },
+ {
+  "text": " that",
+  "startMs": 3135,
+  "endMs": 3239,
+  "timestampMs": 3187,
+  "confidence": 1
+ },
+ {
+  "text": " catches",
+  "startMs": 3286,
+  "endMs": 3646,
+  "timestampMs": 3466,
+  "confidence": 1
+ },
+ {
+  "text": " failed",
+  "startMs": 3704,
+  "endMs": 3947,
+  "timestampMs": 3826,
+  "confidence": 1
+ },
+ {
+  "text": " prints.",
+  "startMs": 3994,
+  "endMs": 4690,
+  "timestampMs": 4342,
+  "confidence": 1
+ }
+]

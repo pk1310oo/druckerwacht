@@ -1,0 +1,79 @@
+[
+ {
+  "text": "All",
+  "startMs": 0,
+  "endMs": 209,
+  "timestampMs": 105,
+  "confidence": 1
+ },
+ {
+  "text": " your",
+  "startMs": 267,
+  "endMs": 383,
+  "timestampMs": 325,
+  "confidence": 1
+ },
+ {
+  "text": " printers",
+  "startMs": 453,
+  "endMs": 906,
+  "timestampMs": 680,
+  "confidence": 1
+ },
+ {
+  "text": " in",
+  "startMs": 952,
+  "endMs": 1010,
+  "timestampMs": 981,
+  "confidence": 1
+ },
+ {
+  "text": " one",
+  "startMs": 1091,
+  "endMs": 1242,
+  "timestampMs": 1167,
+  "confidence": 1
+ },
+ {
+  "text": " app.",
+  "startMs": 1277,
+  "endMs": 1556,
+  "timestampMs": 1417,
+  "confidence": 1
+ },
+ {
+  "text": " Creality,",
+  "startMs": 1997,
+  "endMs": 2577,
+  "timestampMs": 2287,
+  "confidence": 1
+ },
+ {
+  "text": " Klipper,",
+  "startMs": 2612,
+  "endMs": 3088,
+  "timestampMs": 2850,
+  "confidence": 1
+ },
+ {
+  "text": " OctoPrint",
+  "startMs": 3216,
+  "endMs": 3855,
+  "timestampMs": 3536,
+  "confidence": 1
+ },
+ {
+  "text": " or",
+  "startMs": 3924,
+  "endMs": 4075,
+  "timestampMs": 4000,
+  "confidence": 1
+ },
+ {
+  "text": " Prusa.",
+  "startMs": 4145,
+  "endMs": 4923,
+  "timestampMs": 4534,
+  "confidence": 1
+ }
+]
