@@ -1,12 +1,33 @@
 {
   "voice": "nPczCjzI2devNBz1zQrb",
   "scenes": [
-    { "id": "s1-hook", "text": "Your 3D printer can do way more than you think." },
-    { "id": "s2-live", "text": "Druckerwacht shows every print live: temperatures, progress, and exactly when it's done." },
-    { "id": "s3-fleet", "text": "All your printers in one app. Creality, Klipper, OctoPrint or Prusa." },
-    { "id": "s4-sleep", "text": "At night, switch to Deep Sleep: slow, quiet, and every fan off." },
-    { "id": "s5-ai", "text": "And the best part: just say what you need. \"Add a hook on the front.\" The AI builds it right onto your model." },
-    { "id": "s6-stats", "text": "Plus stats, power costs, and an AI watchdog that catches failed prints." },
-    { "id": "s7-end", "text": "Druckerwacht. Free for Windows, Mac and Linux. Link in bio." }
+    {
+      "id": "s1-hook",
+      "text": "Your 3D printer can do way more than you think."
+    },
+    {
+      "id": "s2-live",
+      "text": "This app shows every print live: temperatures, progress, and exactly when it's done."
+    },
+    {
+      "id": "s3-fleet",
+      "text": "All your printers in one app. Creality, Klipper, OctoPrint or Prusa."
+    },
+    {
+      "id": "s4-sleep",
+      "text": "At night, switch to Deep Sleep: slow, quiet, and every fan off."
+    },
+    {
+      "id": "s5-ai",
+      "text": "And the best part: just say what you need. \"Add a hook on the front.\" The AI builds it right onto your model."
+    },
+    {
+      "id": "s6-stats",
+      "text": "Plus stats, power costs, and an AI watchdog that catches failed prints."
+    },
+    {
+      "id": "s7-end",
+      "text": "Free for Windows, Mac and Linux. Link in bio."
+    }
   ]
 }
