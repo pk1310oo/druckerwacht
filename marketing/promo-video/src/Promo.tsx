@@ -24,6 +24,7 @@ export const FPS = 30;
 const VOICE_START = 8; // Frames nach Szenenbeginn (nach der Überblendung)
 const PAD = 0.5; // Sekunden Luft nach dem Satz
 const TRANS = 12;
+const WITH_MUSIC = false;
 const secs = Object.fromEntries((meta as { id: string; seconds: number }[]).map((m) => [m.id, m.seconds]));
 export const sceneFrames = (id: string, extra = 0) => Math.round((secs[id] + PAD + extra) * FPS) + VOICE_START;
 
@@ -293,10 +294,14 @@ export const Promo: React.FC = () => {
           <Whoosh />
         </Sequence>
       ))}
-      <Audio
-        src={staticFile("music.wav")}
-        volume={(fr) => interpolate(fr, [0, 15, total - 45, total], [0, 0.16, 0.16, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })}
-      />
+      {/* Hintergrundmusik: aus – die Musik kommt beim Hochladen (TikTok/CapCut) selbst dazu.
+          Zum Einschalten WITH_MUSIC auf true setzen (Datei public/music.wav, scripts/make-music.py). */}
+      {WITH_MUSIC && (
+        <Audio
+          src={staticFile("music.wav")}
+          volume={(fr) => interpolate(fr, [0, 15, total - 45, total], [0, 0.16, 0.16, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })}
+        />
+      )}
     </AbsoluteFill>
   );
 };
