@@ -50,9 +50,9 @@ export const Headline: React.FC<{ text: string; accent?: string[]; delay?: numbe
   return (
     <div style={{ position: "absolute", top, left: 80, right: 80, textAlign: "center", fontFamily: C.font, fontWeight: 800, fontSize: size, lineHeight: 1.08, letterSpacing: "-0.03em", color: C.text }}>
       {words.map((w, i) => {
-        const s = spring({ frame: f - delay - i * 3, fps, config: { damping: 14, mass: 0.6 } });
+        const s = spring({ frame: f - delay - i * 3, fps, config: { damping: 200, mass: 0.6 }, durationInFrames: 14 });
         return (
-          <span key={i} style={{ display: "inline-block", marginRight: "0.25em", opacity: s, translate: `0px ${(1 - s) * 40}px`, color: accent.includes(w.replace(/[.,:!?]/g, "")) ? C.accent : undefined }}>
+          <span key={i} style={{ display: "inline-block", marginRight: "0.25em", opacity: s, translate: s > 0.995 ? undefined : `0px ${Math.round((1 - s) * 40)}px`, color: accent.includes(w.replace(/[.,:!?]/g, "")) ? C.accent : undefined }}>
             {w}
           </span>
         );
@@ -137,7 +137,7 @@ export const Cursor: React.FC<{ path: { at: number; x: number; y: number }[]; cl
 export const Pill: React.FC<{ children: React.ReactNode; delay: number; strong?: boolean; size?: number }> = ({ children, delay, strong, size = 42 }) => {
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
-  const s = spring({ frame: f - delay, fps, config: { damping: 12, mass: 0.5 } });
+  const s = spring({ frame: f - delay, fps, config: { damping: 16, mass: 0.5 } });
   return (
     <span
       style={{
@@ -153,8 +153,9 @@ export const Pill: React.FC<{ children: React.ReactNode; delay: number; strong?:
         background: strong ? `linear-gradient(180deg, ${C.accent}, #b85e40)` : "rgba(255,255,255,0.08)",
         border: strong ? "none" : "1.5px solid rgba(255,255,255,0.14)",
         boxShadow: strong ? `0 10px 40px ${C.accent}66` : "none",
-        opacity: s,
-        scale: String(0.6 + 0.4 * s),
+        opacity: Math.min(1, s),
+        scale: Math.abs(1 - s) < 0.004 ? undefined : String(0.6 + 0.4 * s),
+        fontVariantNumeric: "tabular-nums",
       }}
     >
       {children}
@@ -191,9 +192,9 @@ const CaptionPage: React.FC<{ page: ReturnType<typeof createTikTokStyleCaptions>
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
   const nowMs = page.startMs + (f / fps) * 1000;
-  const pop = spring({ frame: f, fps, config: { damping: 12, mass: 0.4 } });
+  const pop = spring({ frame: f, fps, config: { damping: 200 }, durationInFrames: 5 });
   return (
-    <div style={{ position: "absolute", top, left: 90, right: 150, textAlign: "center", fontFamily: C.font, fontWeight: 900, fontSize: 70, lineHeight: 1.15, letterSpacing: "-0.01em", scale: String(0.85 + 0.15 * pop) }}>
+    <div style={{ position: "absolute", top, left: 90, right: 150, textAlign: "center", fontFamily: C.font, fontWeight: 900, fontSize: 70, lineHeight: 1.15, letterSpacing: "-0.01em", fontVariantNumeric: "tabular-nums", opacity: pop, scale: pop > 0.995 ? undefined : String(0.94 + 0.06 * pop) }}>
       {page.tokens.map((t, i) => {
         const active = nowMs >= t.fromMs && nowMs < t.toMs;
         return (

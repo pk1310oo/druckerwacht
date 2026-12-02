@@ -54,8 +54,8 @@ const Voice: React.FC<{ id: string; captions: Caption[]; capTop?: number }> = ({
 const Card: React.FC<{ x?: number; y: number; w?: number; h: number; delay?: number; children: React.ReactNode; style?: React.CSSProperties }> = ({ x = 80, y, w = 920, h, delay = 0, children, style }) => {
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
-  const s = spring({ frame: f - delay, fps, config: { damping: 18, mass: 0.8 } });
-  const float = Math.sin((f + delay * 7) / 40) * 6;
+  const s = spring({ frame: f - delay, fps, config: { damping: 22, mass: 0.8 } });
+  const settled = s > 0.995;
   return (
     <div
       style={{
@@ -69,10 +69,11 @@ const Card: React.FC<{ x?: number; y: number; w?: number; h: number; delay?: num
         border: "1.5px solid rgba(255,255,255,0.12)",
         boxShadow: `0 40px 120px rgba(0,0,0,0.55), inset 0 1px 0 rgba(255,255,255,0.08)`,
         backdropFilter: "blur(20px)",
-        opacity: s,
-        translate: `0px ${(1 - s) * 140 + float}px`,
-        scale: String(0.92 + 0.08 * s),
+        opacity: Math.min(1, s),
+        translate: settled ? undefined : `0px ${Math.round((1 - s) * 140)}px`,
+        scale: settled ? undefined : String(0.92 + 0.08 * s),
         fontFamily: C.font,
+        fontVariantNumeric: "tabular-nums",
         color: C.text,
         overflow: "hidden",
         ...style,
