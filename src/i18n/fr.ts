@@ -198,7 +198,7 @@ export const FR: Record<string, string> = {
   "Projekt konnte nicht gespeichert werden.": "Le projet n’a pas pu être enregistré.",
   "Projekt konnte nicht geöffnet werden.": "Le projet n’a pas pu être ouvert.",
   "Modell hierher ziehen": "Dépose un modèle ici",
-  "STL, OBJ oder 3MF – oder über „Öffnen“ auswählen. Druckbett: 220 × 220 × 245 mm.": "STL, OBJ ou 3MF – ou choisis-en un via « Ouvrir ». Volume d’impression : 220 × 220 × 245 mm.",
+  "STL, OBJ oder 3MF – oder über „Öffnen“ auswählen. Druckbett: 220 × 220 × 245 mm.": "STL, OBJ ou 3MF – ou choisis-en un via « Ouvrir ». Volume d’impression : 220 × 220 × 245 mm.",
   "Modell öffnen": "Ouvrir un modèle",
   "Lade Modell…": "Chargement du modèle…",
   "Loslassen zum Hinzufügen": "Relâche pour ajouter",

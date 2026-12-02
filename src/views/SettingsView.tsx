@@ -1,4 +1,4 @@
-import { ABO } from "../slicer/aiDesignerAbo";
+import { ABO } from "../lib/abo";
 import { useEffect, useMemo, useState } from "react";
 import { BrainCircuit, Bug, Coffee, Check, Copy, Download, ExternalLink, FolderGit2, KeyRound, Loader2, Pencil, PlugZap, Plus, Radar, RefreshCw, Search, Send, Smartphone, Trash2, Wifi } from "lucide-react";
 import { useStore } from "../lib/store";

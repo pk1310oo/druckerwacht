@@ -1708,6 +1708,17 @@ fn timelapse_delete(app: AppHandle, id: String) -> Result<(), String> {
 #[cfg_attr(mobile, tauri::mobile_entry_point)]
 pub fn run() {
     tauri::Builder::default()
+        // Zweiter Start: kein zweites Fenster (zwei Apps würden sich um den Drucker streiten),
+        // sondern das offene Fenster nach vorn holen
+        .plugin(tauri_plugin_single_instance::init(|app, _args, _cwd| {
+            if let Some(w) = app.get_webview_window("main") {
+                let _ = w.unminimize();
+                let _ = w.show();
+                let _ = w.set_focus();
+            }
+        }))
+        // Fenstergröße und -position merken
+        .plugin(tauri_plugin_window_state::Builder::default().build())
         .plugin(tauri_plugin_notification::init())
         .plugin(tauri_plugin_dialog::init())
         .manage(slicer::SlicerState::default())

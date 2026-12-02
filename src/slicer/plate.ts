@@ -116,7 +116,7 @@ export class Plate {
     this.renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
     this.renderer.setClearColor(COLOR.bg);
     this.renderer.shadowMap.enabled = true;
-    this.renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+    this.renderer.shadowMap.type = THREE.PCFShadowMap;
     // Die Leinwand füllt per CSS immer die ganze Fläche; die Pixelgröße folgt per ResizeObserver.
     Object.assign(this.renderer.domElement.style, { display: "block", outline: "none", position: "absolute", inset: "0", width: "100%", height: "100%" });
 

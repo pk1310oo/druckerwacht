@@ -12,7 +12,7 @@ import { invoke } from "@tauri-apps/api/core";
 import { AiDesignError, execTool, LANG, MAX_TURNS, preparePart, SYSTEM, TOOLS, type AiProgress, type AiResult } from "./aiDesigner";
 import { renderViews } from "./aiRender";
 
-export const ABO = import.meta.env.VITE_DW_ABO === "1";
+export { ABO } from "../lib/abo";
 
 interface Reply {
   text: string;

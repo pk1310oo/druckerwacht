@@ -198,7 +198,7 @@ export const ES: Record<string, string> = {
   "Projekt konnte nicht gespeichert werden.": "No se pudo guardar el proyecto.",
   "Projekt konnte nicht geöffnet werden.": "No se pudo abrir el proyecto.",
   "Modell hierher ziehen": "Suelta un modelo aquí",
-  "STL, OBJ oder 3MF – oder über „Öffnen“ auswählen. Druckbett: 220 × 220 × 245 mm.": "STL, OBJ o 3MF, o elige uno con «Abrir». Volumen de impresión: 220 × 220 × 245 mm.",
+  "STL, OBJ oder 3MF – oder über „Öffnen“ auswählen. Druckbett: 220 × 220 × 245 mm.": "STL, OBJ o 3MF, o elige uno con «Abrir». Volumen de impresión: 220 × 220 × 245 mm.",
   "Modell öffnen": "Abrir modelo",
   "Lade Modell…": "Cargando modelo…",
   "Loslassen zum Hinzufügen": "Suelta para añadir",

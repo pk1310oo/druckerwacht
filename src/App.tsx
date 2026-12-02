@@ -1,10 +1,9 @@
-import { useEffect, useRef, useState } from "react";
+import { lazy, Suspense, useEffect, useRef, useState } from "react";
 import { Header, Sidebar, type ViewId } from "./components/Shell";
 import { Dashboard } from "./views/Dashboard";
 import { CameraView } from "./views/CameraView";
 import { HistoryView } from "./views/HistoryView";
 import { SettingsView } from "./views/SettingsView";
-import { SlicerView } from "./views/SlicerView";
 import { FilamentView } from "./views/FilamentView";
 import { consume } from "./lib/spools";
 import { useFxLevel } from "./lib/fx";
@@ -13,6 +12,9 @@ import { useNightAutomation } from "./lib/night";
 import { useZOffsetAutomation } from "./lib/zoffset";
 import { useVoiceAnnouncements } from "./lib/voice";
 import { useStore } from "./lib/store";
+
+// Der Slicer (three.js, Manifold, KI-Designer) wird erst beim ersten Öffnen geladen – die App startet schneller
+const SlicerView = lazy(() => import("./views/SlicerView").then((m) => ({ default: m.SlicerView })));
 import { resolveLang, setLang } from "./lib/i18n";
 import { setBackendLanguage } from "./lib/api";
 import { applyTheme, resolveTheme } from "./lib/theme";
@@ -81,7 +83,9 @@ export default function App() {
           {!ready ? null : view === "dashboard" ? (
             <Dashboard go={setView} />
           ) : view === "slicer" ? (
-            <SlicerView go={setView} />
+            <Suspense fallback={null}>
+              <SlicerView go={setView} />
+            </Suspense>
           ) : view === "camera" ? (
             <CameraView go={setView} />
           ) : view === "history" ? (

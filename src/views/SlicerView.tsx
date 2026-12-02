@@ -781,7 +781,7 @@ export function SlicerView({ go }: { go: (v: ViewId) => void }) {
                 icon={Upload}
                 accent
                 title={t("Modell hierher ziehen")}
-                text={t("STL, OBJ oder 3MF – oder über „Öffnen“ auswählen. Druckbett: 220 × 220 × 245 mm.")}
+                text={t("STL, OBJ oder 3MF – oder über „Öffnen“ auswählen. Druckbett: 220 × 220 × 245 mm.")}
                 actions={
                   <button className="btn primary" onClick={() => void openDialog()}>
                     <FolderOpen size={16} /> {t("Modell öffnen")}

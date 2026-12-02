@@ -5,8 +5,12 @@
 import { useEffect, useRef, useState } from "react";
 import { ExternalLink, KeyRound, Loader2, Send, Sparkles, Square, Undo2, X } from "lucide-react";
 import type { Plate } from "./plate";
-import { AiDesignError, runAiDesign, type AiPhase } from "./aiDesigner";
-import { ABO, aboStatus, runAiDesignAbo } from "./aiDesignerAbo";
+import type { AiPhase } from "./aiDesigner";
+import { ABO } from "../lib/abo";
+
+// Die KI-Module (mit der Anthropic-Bibliothek) erst laden, wenn sie gebraucht werden
+const loadAi = () => import("./aiDesigner");
+const loadAbo = () => import("./aiDesignerAbo");
 import { getLang, t } from "../lib/i18n";
 import { useStore } from "../lib/store";
 import { saveSettings } from "../lib/api";
@@ -34,9 +38,12 @@ type State =
   | { kind: "error"; message: string };
 
 function errorText(e: unknown): string | null {
-  if (!(e instanceof AiDesignError)) return t("KI-Designer: {m}", { m: e instanceof Error ? e.message : String(e) });
+  // AiDesignError (aus dem nachgeladenen Modul) erkennt man an „kind“
+  const kind = e instanceof Error ? (e as Error & { kind?: string }).kind : undefined;
+  if (!kind) return t("KI-Designer: {m}", { m: e instanceof Error ? e.message : String(e) });
+  if (!(e instanceof Error)) return null;
   if (e.message === "abort") return null;
-  switch (e.kind) {
+  switch (kind) {
     case "key":
       return t("Der API-Schlüssel wurde abgelehnt – bitte in den Einstellungen prüfen.");
     case "offline":
@@ -64,7 +71,7 @@ export function AiDesignBar({ plate, partName, hidden }: { plate: Plate; partNam
   // Abo-Ausgabe: Claude Code statt API-Schlüssel
   const [aboFound, setAboFound] = useState<boolean | null>(null);
   useEffect(() => {
-    if (ABO) void aboStatus().then((s) => setAboFound(s.found));
+    if (ABO) void loadAbo().then((m) => m.aboStatus()).then((s) => setAboFound(s.found));
   }, []);
   const ready = ABO ? aboFound === true : !!apiKey;
   // Anderes Teil gewählt: altes Ergebnis/Fehler ausblenden
@@ -86,8 +93,8 @@ export function AiDesignBar({ plate, partName, hidden }: { plate: Plate; partNam
         signal: ctrl.signal,
         onProgress: (p: { phase: AiPhase; turn: number; note?: string }) => setState({ kind: "running", phase: p.phase, round: p.turn, note: p.note }),
       };
-      const res = ABO ? await runAiDesignAbo(job) : await runAiDesign({ ...job, apiKey });
-      if (!plate.applyAiResult(part.id, res.geometry)) throw new AiDesignError(t("Das Teil ist nicht mehr auf der Platte."));
+      const res = ABO ? await (await loadAbo()).runAiDesignAbo(job) : await (await loadAi()).runAiDesign({ ...job, apiKey });
+      if (!plate.applyAiResult(part.id, res.geometry)) throw new Error(t("Das Teil ist nicht mehr auf der Platte."));
       setState({ kind: "done", summary: res.summary || t("Fertig – an das Teil angebaut."), cost: res.costUsd });
       setPrompt("");
     } catch (e) {

@@ -11,7 +11,7 @@ import { clearJobs, findCopy, historyThumbCandidates, reprint, reprintNames } fr
 import { fmtDateTime, fmtDuration, fmtNum } from "../lib/format";
 import { Card, EmptyState, Segmented } from "../components/ui";
 import type { JobRecord, PrinterJob } from "../lib/types";
-import { t } from "../lib/i18n";
+import { locale, t } from "../lib/i18n";
 
 const RESULT: Record<JobRecord["result"], { label: string; icon: typeof CheckCircle2 }> = {
   finished: { get label() { return t("Fertig"); }, icon: CheckCircle2 },
@@ -365,7 +365,7 @@ function StatsCard() {
             <div key={w.from} className={`st-col${i === weeks.length - 1 ? " now" : ""}`} title={`${fmtNum(w.hours, 1)} h · ${w.n}`}>
               <span className="st-val num">{w.hours >= 0.05 ? fmtNum(w.hours, w.hours < 10 ? 1 : 0) : ""}</span>
               <i style={{ height: `${Math.max(2, (w.hours / max) * 100)}%` }} />
-              <span className="st-lbl num">{new Date(w.from).toLocaleDateString(undefined, { day: "2-digit", month: "2-digit" })}</span>
+              <span className="st-lbl num">{new Date(w.from).toLocaleDateString(locale(), { day: "2-digit", month: "2-digit" })}</span>
             </div>
           ))}
         </div>
@@ -459,7 +459,7 @@ function CalendarCard() {
           <button className="btn sm ghost" aria-label={t("Voriger Monat")} onClick={() => shift(-1)}>
             <ChevronLeft size={14} />
           </button>
-          <b>{m.toLocaleDateString(undefined, { month: "long", year: "numeric" })}</b>
+          <b>{m.toLocaleDateString(locale(), { month: "long", year: "numeric" })}</b>
           <button className="btn sm ghost" aria-label={t("Nächster Monat")} disabled={next > Date.now()} onClick={() => shift(1)}>
             <ChevronRight size={14} />
           </button>

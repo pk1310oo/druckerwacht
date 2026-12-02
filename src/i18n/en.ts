@@ -217,7 +217,7 @@ export const EN: Record<string, string> = {
   "Projekt konnte nicht gespeichert werden.": "The project could not be saved.",
   "Projekt konnte nicht geöffnet werden.": "The project could not be opened.",
   "Modell hierher ziehen": "Drop a model here",
-  "STL, OBJ oder 3MF – oder über „Öffnen“ auswählen. Druckbett: 220 × 220 × 245 mm.": "STL, OBJ or 3MF – or choose one via “Open”. Build volume: 220 × 220 × 245 mm.",
+  "STL, OBJ oder 3MF – oder über „Öffnen“ auswählen. Druckbett: 220 × 220 × 245 mm.": "STL, OBJ or 3MF – or choose one via “Open”. Build volume: 220 × 220 × 245 mm.",
   "Modell öffnen": "Open model",
   "Lade Modell…": "Loading model…",
   "Loslassen zum Hinzufügen": "Release to add",

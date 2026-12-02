@@ -198,7 +198,7 @@ export const PL: Record<string, string> = {
   "Projekt konnte nicht gespeichert werden.": "Nie udało się zapisać projektu.",
   "Projekt konnte nicht geöffnet werden.": "Nie udało się otworzyć projektu.",
   "Modell hierher ziehen": "Upuść model tutaj",
-  "STL, OBJ oder 3MF – oder über „Öffnen“ auswählen. Druckbett: 220 × 220 × 245 mm.": "STL, OBJ lub 3MF – albo wybierz przez „Otwórz”. Obszar roboczy: 220 × 220 × 245 mm.",
+  "STL, OBJ oder 3MF – oder über „Öffnen“ auswählen. Druckbett: 220 × 220 × 245 mm.": "STL, OBJ lub 3MF – albo wybierz przez „Otwórz”. Obszar roboczy: 220 × 220 × 245 mm.",
   "Modell öffnen": "Otwórz model",
   "Lade Modell…": "Wczytywanie modelu…",
   "Loslassen zum Hinzufügen": "Puść, aby dodać",
