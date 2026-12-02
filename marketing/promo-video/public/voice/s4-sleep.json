@@ -1,0 +1,86 @@
+[
+ {
+  "text": "Nachts",
+  "startMs": 0,
+  "endMs": 406,
+  "timestampMs": 203,
+  "confidence": 1
+ },
+ {
+  "text": " schaltest",
+  "startMs": 430,
+  "endMs": 824,
+  "timestampMs": 627,
+  "confidence": 1
+ },
+ {
+  "text": " du",
+  "startMs": 848,
+  "endMs": 917,
+  "timestampMs": 883,
+  "confidence": 1
+ },
+ {
+  "text": " einfach",
+  "startMs": 975,
+  "endMs": 1324,
+  "timestampMs": 1150,
+  "confidence": 1
+ },
+ {
+  "text": " auf",
+  "startMs": 1358,
+  "endMs": 1463,
+  "timestampMs": 1411,
+  "confidence": 1
+ },
+ {
+  "text": " Tiefschlaf:",
+  "startMs": 1533,
+  "endMs": 2334,
+  "timestampMs": 1934,
+  "confidence": 1
+ },
+ {
+  "text": " langsam,",
+  "startMs": 2577,
+  "endMs": 3193,
+  "timestampMs": 2885,
+  "confidence": 1
+ },
+ {
+  "text": " leise,",
+  "startMs": 3309,
+  "endMs": 3878,
+  "timestampMs": 3594,
+  "confidence": 1
+ },
+ {
+  "text": " und",
+  "startMs": 4052,
+  "endMs": 4191,
+  "timestampMs": 4122,
+  "confidence": 1
+ },
+ {
+  "text": " alle",
+  "startMs": 4272,
+  "endMs": 4481,
+  "timestampMs": 4377,
+  "confidence": 1
+ },
+ {
+  "text": " Lüfter",
+  "startMs": 4528,
+  "endMs": 4865,
+  "timestampMs": 4697,
+  "confidence": 1
+ },
+ {
+  "text": " aus.",
+  "startMs": 4911,
+  "endMs": 5619,
+  "timestampMs": 5265,
+  "confidence": 1
+ }
+]

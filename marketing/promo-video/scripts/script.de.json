@@ -1,0 +1,12 @@
+{
+  "voice": "JBFqnCBsd6RMkjVDRZzb",
+  "scenes": [
+    { "id": "s1-hook", "text": "Dein 3D-Drucker kann viel mehr, als du denkst." },
+    { "id": "s2-live", "text": "Mit Druckerwacht siehst du jeden Druck live: Temperatur, Fortschritt, und wann er fertig ist." },
+    { "id": "s3-fleet", "text": "Und zwar für alle deine Drucker. Creality, Klipper, OctoPrint oder Prusa." },
+    { "id": "s4-sleep", "text": "Nachts schaltest du einfach auf Tiefschlaf: langsam, leise, und alle Lüfter aus." },
+    { "id": "s5-ai", "text": "Und jetzt das Beste: Sag einfach, was du brauchst. „Haken vorne dran.“ Die KI baut ihn direkt an dein Modell." },
+    { "id": "s6-stats", "text": "Dazu Statistik, Stromkosten und ein KI-Wächter, der Fehldrucke erkennt." },
+    { "id": "s7-end", "text": "Druckerwacht. Kostenlos für Windows, Mac und Linux. Link in der Bio." }
+  ]
+}

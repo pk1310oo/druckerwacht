@@ -1,0 +1,58 @@
+[
+ {
+  "text": "Dein",
+  "startMs": 0,
+  "endMs": 267,
+  "timestampMs": 134,
+  "confidence": 1
+ },
+ {
+  "text": " 3D-Drucker",
+  "startMs": 383,
+  "endMs": 1057,
+  "timestampMs": 720,
+  "confidence": 1
+ },
+ {
+  "text": " kann",
+  "startMs": 1103,
+  "endMs": 1265,
+  "timestampMs": 1184,
+  "confidence": 1
+ },
+ {
+  "text": " viel",
+  "startMs": 1335,
+  "endMs": 1556,
+  "timestampMs": 1446,
+  "confidence": 1
+ },
+ {
+  "text": " mehr,",
+  "startMs": 1625,
+  "endMs": 1892,
+  "timestampMs": 1759,
+  "confidence": 1
+ },
+ {
+  "text": " als",
+  "startMs": 1927,
+  "endMs": 2067,
+  "timestampMs": 1997,
+  "confidence": 1
+ },
+ {
+  "text": " du",
+  "startMs": 2113,
+  "endMs": 2183,
+  "timestampMs": 2148,
+  "confidence": 1
+ },
+ {
+  "text": " denkst.",
+  "startMs": 2241,
+  "endMs": 2972,
+  "timestampMs": 2607,
+  "confidence": 1
+ }
+]

@@ -1,0 +1,79 @@
+[
+ {
+  "text": "Druckerwacht.",
+  "startMs": 0,
+  "endMs": 813,
+  "timestampMs": 407,
+  "confidence": 1
+ },
+ {
+  "text": " Kostenlos",
+  "startMs": 1022,
+  "endMs": 1625,
+  "timestampMs": 1324,
+  "confidence": 1
+ },
+ {
+  "text": " für",
+  "startMs": 1683,
+  "endMs": 1800,
+  "timestampMs": 1742,
+  "confidence": 1
+ },
+ {
+  "text": " Windows,",
+  "startMs": 1834,
+  "endMs": 2287,
+  "timestampMs": 2061,
+  "confidence": 1
+ },
+ {
+  "text": " Mac",
+  "startMs": 2334,
+  "endMs": 2519,
+  "timestampMs": 2427,
+  "confidence": 1
+ },
+ {
+  "text": " und",
+  "startMs": 2601,
+  "endMs": 2694,
+  "timestampMs": 2648,
+  "confidence": 1
+ },
+ {
+  "text": " Linux.",
+  "startMs": 2763,
+  "endMs": 3309,
+  "timestampMs": 3036,
+  "confidence": 1
+ },
+ {
+  "text": " Link",
+  "startMs": 3634,
+  "endMs": 3901,
+  "timestampMs": 3768,
+  "confidence": 1
+ },
+ {
+  "text": " in",
+  "startMs": 3959,
+  "endMs": 4029,
+  "timestampMs": 3994,
+  "confidence": 1
+ },
+ {
+  "text": " der",
+  "startMs": 4075,
+  "endMs": 4168,
+  "timestampMs": 4122,
+  "confidence": 1
+ },
+ {
+  "text": " Bio.",
+  "startMs": 4214,
+  "endMs": 4923,
+  "timestampMs": 4569,
+  "confidence": 1
+ }
+]

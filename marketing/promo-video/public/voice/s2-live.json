@@ -1,0 +1,100 @@
+[
+ {
+  "text": "Mit",
+  "startMs": 0,
+  "endMs": 209,
+  "timestampMs": 105,
+  "confidence": 1
+ },
+ {
+  "text": " Druckerwacht",
+  "startMs": 232,
+  "endMs": 859,
+  "timestampMs": 546,
+  "confidence": 1
+ },
+ {
+  "text": " siehst",
+  "startMs": 952,
+  "endMs": 1231,
+  "timestampMs": 1092,
+  "confidence": 1
+ },
+ {
+  "text": " du",
+  "startMs": 1254,
+  "endMs": 1335,
+  "timestampMs": 1295,
+  "confidence": 1
+ },
+ {
+  "text": " jeden",
+  "startMs": 1416,
+  "endMs": 1695,
+  "timestampMs": 1556,
+  "confidence": 1
+ },
+ {
+  "text": " Druck",
+  "startMs": 1741,
+  "endMs": 1962,
+  "timestampMs": 1852,
+  "confidence": 1
+ },
+ {
+  "text": " live:",
+  "startMs": 2043,
+  "endMs": 2415,
+  "timestampMs": 2229,
+  "confidence": 1
+ },
+ {
+  "text": " Temperatur,",
+  "startMs": 2496,
+  "endMs": 3251,
+  "timestampMs": 2874,
+  "confidence": 1
+ },
+ {
+  "text": " Fortschritt,",
+  "startMs": 3320,
+  "endMs": 3913,
+  "timestampMs": 3617,
+  "confidence": 1
+ },
+ {
+  "text": " und",
+  "startMs": 3959,
+  "endMs": 4098,
+  "timestampMs": 4029,
+  "confidence": 1
+ },
+ {
+  "text": " wann",
+  "startMs": 4156,
+  "endMs": 4296,
+  "timestampMs": 4226,
+  "confidence": 1
+ },
+ {
+  "text": " er",
+  "startMs": 4331,
+  "endMs": 4377,
+  "timestampMs": 4354,
+  "confidence": 1
+ },
+ {
+  "text": " fertig",
+  "startMs": 4423,
+  "endMs": 4772,
+  "timestampMs": 4598,
+  "confidence": 1
+ },
+ {
+  "text": " ist.",
+  "startMs": 4818,
+  "endMs": 5387,
+  "timestampMs": 5103,
+  "confidence": 1
+ }
+]

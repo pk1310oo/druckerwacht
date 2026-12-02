@@ -1,0 +1,142 @@
+[
+ {
+  "text": "Und",
+  "startMs": 0,
+  "endMs": 151,
+  "timestampMs": 76,
+  "confidence": 1
+ },
+ {
+  "text": " jetzt",
+  "startMs": 209,
+  "endMs": 395,
+  "timestampMs": 302,
+  "confidence": 1
+ },
+ {
+  "text": " das",
+  "startMs": 418,
+  "endMs": 557,
+  "timestampMs": 488,
+  "confidence": 1
+ },
+ {
+  "text": " Beste:",
+  "startMs": 627,
+  "endMs": 1126,
+  "timestampMs": 877,
+  "confidence": 1
+ },
+ {
+  "text": " Sag",
+  "startMs": 1300,
+  "endMs": 1533,
+  "timestampMs": 1417,
+  "confidence": 1
+ },
+ {
+  "text": " einfach,",
+  "startMs": 1591,
+  "endMs": 1927,
+  "timestampMs": 1759,
+  "confidence": 1
+ },
+ {
+  "text": " was",
+  "startMs": 1950,
+  "endMs": 2101,
+  "timestampMs": 2026,
+  "confidence": 1
+ },
+ {
+  "text": " du",
+  "startMs": 2148,
+  "endMs": 2218,
+  "timestampMs": 2183,
+  "confidence": 1
+ },
+ {
+  "text": " brauchst.",
+  "startMs": 2264,
+  "endMs": 2798,
+  "timestampMs": 2531,
+  "confidence": 1
+ },
+ {
+  "text": " „Haken",
+  "startMs": 2972,
+  "endMs": 3402,
+  "timestampMs": 3187,
+  "confidence": 1
+ },
+ {
+  "text": " vorne",
+  "startMs": 3448,
+  "endMs": 3704,
+  "timestampMs": 3576,
+  "confidence": 1
+ },
+ {
+  "text": " dran.“",
+  "startMs": 3738,
+  "endMs": 4261,
+  "timestampMs": 4000,
+  "confidence": 1
+ },
+ {
+  "text": " Die",
+  "startMs": 4586,
+  "endMs": 4714,
+  "timestampMs": 4650,
+  "confidence": 1
+ },
+ {
+  "text": " KI",
+  "startMs": 4760,
+  "endMs": 5016,
+  "timestampMs": 4888,
+  "confidence": 1
+ },
+ {
+  "text": " baut",
+  "startMs": 5132,
+  "endMs": 5341,
+  "timestampMs": 5237,
+  "confidence": 1
+ },
+ {
+  "text": " ihn",
+  "startMs": 5410,
+  "endMs": 5480,
+  "timestampMs": 5445,
+  "confidence": 1
+ },
+ {
+  "text": " direkt",
+  "startMs": 5526,
+  "endMs": 5840,
+  "timestampMs": 5683,
+  "confidence": 1
+ },
+ {
+  "text": " an",
+  "startMs": 5875,
+  "endMs": 5944,
+  "timestampMs": 5910,
+  "confidence": 1
+ },
+ {
+  "text": " dein",
+  "startMs": 5991,
+  "endMs": 6118,
+  "timestampMs": 6055,
+  "confidence": 1
+ },
+ {
+  "text": " Modell.",
+  "startMs": 6177,
+  "endMs": 6966,
+  "timestampMs": 6572,
+  "confidence": 1
+ }
+]

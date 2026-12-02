@@ -1,0 +1,65 @@
+[
+ {
+  "text": "Dazu",
+  "startMs": 0,
+  "endMs": 337,
+  "timestampMs": 169,
+  "confidence": 1
+ },
+ {
+  "text": " Statistik,",
+  "startMs": 383,
+  "endMs": 1057,
+  "timestampMs": 720,
+  "confidence": 1
+ },
+ {
+  "text": " Stromkosten",
+  "startMs": 1138,
+  "endMs": 2009,
+  "timestampMs": 1574,
+  "confidence": 1
+ },
+ {
+  "text": " und",
+  "startMs": 2159,
+  "endMs": 2357,
+  "timestampMs": 2258,
+  "confidence": 1
+ },
+ {
+  "text": " ein",
+  "startMs": 2415,
+  "endMs": 2508,
+  "timestampMs": 2462,
+  "confidence": 1
+ },
+ {
+  "text": " KI-Wächter,",
+  "startMs": 2589,
+  "endMs": 3251,
+  "timestampMs": 2920,
+  "confidence": 1
+ },
+ {
+  "text": " der",
+  "startMs": 3274,
+  "endMs": 3379,
+  "timestampMs": 3327,
+  "confidence": 1
+ },
+ {
+  "text": " Fehldrucke",
+  "startMs": 3437,
+  "endMs": 3971,
+  "timestampMs": 3704,
+  "confidence": 1
+ },
+ {
+  "text": " erkennt.",
+  "startMs": 4005,
+  "endMs": 4737,
+  "timestampMs": 4371,
+  "confidence": 1
+ }
+]
